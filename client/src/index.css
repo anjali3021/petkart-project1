@@ -1,0 +1,175 @@
+/* Theme */
+body {
+  background: #f4f6f9;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Card UI */
+.card {
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+/* Buttons */
+.btn-warning {
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* Links */
+a {
+  text-decoration: none !important;
+}
+
+body{
+margin:0;
+background:#f5f7fb;
+font-family:Segoe UI;
+overflow-x:hidden;
+}
+
+.product-card{
+transition:0.5s;
+}
+
+.product-card:hover{
+transform:translateY(-15px) scale(1.03);
+}
+
+.floating-img{
+animation:float 3s ease-in-out infinite;
+}
+
+@keyframes float{
+
+0%{
+transform:translateY(0px);
+}
+
+50%{
+transform:translateY(-20px);
+}
+
+100%{
+transform:translateY(0px);
+}
+
+}
+
+/* NAVBAR */
+
+.custom-navbar{
+background:rgba(17,24,39,0.8) !important;
+backdrop-filter:blur(15px);
+border-bottom:1px solid rgba(255,255,255,0.1);
+box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* LOGO */
+
+.logo-text{
+font-size:32px !important;
+font-weight:800 !important;
+color:#ffb703 !important;
+letter-spacing:1px;
+transition:0.4s;
+}
+
+.logo-text:hover{
+transform:scale(1.05);
+}
+
+/* NAV LINKS */
+
+.nav-item-custom{
+color:white !important;
+font-size:17px;
+font-weight:500;
+position:relative;
+transition:0.4s;
+}
+
+.nav-item-custom:hover{
+color:#ffb703 !important;
+transform:translateY(-2px);
+}
+
+/* CART */
+
+.cart-btn{
+background:#ffb703 !important;
+padding:10px 20px !important;
+border-radius:50px;
+color:black !important;
+font-weight:bold !important;
+transition:0.4s;
+}
+
+.cart-btn:hover{
+transform:scale(1.08);
+background:white !important;
+}
+
+/* LOGIN */
+
+.login-btn{
+background:transparent !important;
+border:2px solid #ffb703 !important;
+color:#ffb703 !important;
+padding:10px 25px !important;
+border-radius:50px !important;
+font-weight:bold !important;
+transition:0.4s;
+}
+
+.login-btn:hover{
+background:#ffb703 !important;
+color:black !important;
+transform:translateY(-3px);
+}
+
+/* REGISTER */
+
+.register-btn{
+background:#ffb703 !important;
+border:none !important;
+color:black !important;
+padding:10px 25px !important;
+border-radius:50px !important;
+font-weight:bold !important;
+transition:0.4s;
+}
+
+.register-btn:hover{
+transform:translateY(-3px) scale(1.05);
+background:white !important;
+}
+
+/* USER */
+
+.user-name{
+color:#ffb703;
+font-weight:bold;
+font-size:16px;
+}
+
+/* LOGOUT */
+
+.logout-btn{
+background:#dc3545 !important;
+border:none !important;
+padding:10px 20px !important;
+border-radius:50px !important;
+font-weight:bold !important;
+transition:0.4s;
+}
+
+.logout-btn:hover{
+transform:translateY(-3px);
+background:#ff4d5a !important;
+}
